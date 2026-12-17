@@ -1,0 +1,12 @@
+# Aşağıdakiler tamamlanmış çalışma kanıtı değil, laboratuvarda uyarlanıp test edilecek şablonlardır.
+
+# Sysmon process creation olaylarını genel olarak görüntüleme
+index=* EventCode=1
+
+# Notepad süreçlerini arama (sourcetype/index alanlarını kendi ortamınıza göre daraltın)
+index=* EventCode=1 Image="*\notepad.exe"
+
+# İsteğe bağlı: parent process ve command line alanları mevcutsa inceleme
+index=* EventCode=1 Image="*\notepad.exe" | table _time host User Image ParentImage CommandLine Hashes
+
+# Not: Alan adları ve alan çıkarımları Sysmon konfigürasyonuna/TA'ya göre değişebilir.

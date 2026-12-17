@@ -1,0 +1,7 @@
+# SPL sorguları – sağlanan rapor/ekran görüntülerinde görülen aramalar
+# 1) Splunk dahili logları
+index=_internal
+
+# 2) Sysmon süreç oluşturma / Notepad filtresi
+# Not: Ekran görüntüsünde arama uyarısı var; sonuçları doğrulamadan kesin kabul etmeyin.
+index=* EventCode=1 Image="*notepad.exe*"

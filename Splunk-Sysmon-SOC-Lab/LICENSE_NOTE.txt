@@ -1,0 +1,1 @@
+This repository contains original learning notes and user-provided lab screenshots. Verify you have permission to publish all materials before making the repository public. Splunk and Sysmon are trademarks of their respective owners; this repository is not affiliated with them.
